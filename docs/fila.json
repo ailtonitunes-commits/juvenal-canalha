@@ -2430,8 +2430,8 @@
     "tipo": "reels",
     "video": "0175.mp4",
     "status": "agendado",
-    "tentativas": 0,
-    "erro": "",
+    "tentativas": 1,
+    "erro": "Instagram recusou a midia: ERROR",
     "media_id": "",
     "publicado_em": ""
   },
